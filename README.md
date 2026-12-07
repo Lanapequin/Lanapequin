@@ -23,8 +23,7 @@ I build end-to-end web applications, cloud-native APIs, and AI-powered systems w
 
 ### 📌 Highlighted Projects
 - **TweetLite — AWS Serverless Microservices Migration:** REST API built in Java & Spring Boot under clean architecture, refactored into serverless microservices on AWS (Lambda, API Gateway, DynamoDB) with Auth0 and IAM policies.
-- **Power Garden: Juicy Brawl:** Real-time multiplayer web game engineered with ASP.NET Core and MongoDB, handling authentication, identity validation, and low-latency QTE mechanics.
-- **Intelligent Water Management Agent (Aqualia Global):** Containerized data-integrity service deployed with Docker on Microsoft Azure with automated business rules and SHA-256 cryptographic validation on Supabase.
+- **Power Garden: Juicy Brawl:** Engineered user authentication, identity validation, and real-time Quick Time Event (QTE) game mechanics in ASP.NET Core with MongoDB persistence, focusing on low-latency concurrency, security, and maintainability.
 
 ---
 
