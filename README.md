@@ -29,5 +29,5 @@ I build end-to-end web applications, cloud-native APIs, and AI-powered systems w
 ---
 
 ### 📫 Connect with Me
-- **LinkedIn:** [linkedin.com/in/TU-LINKEDIN](https://www.linkedin.com/in/laura-natalia-perilla-quintero-7b05613a9)
+- **LinkedIn:** [linkedin.com/in/laura-natalia-perilla-quintero-7b05613a9](https://www.linkedin.com/in/laura-natalia-perilla-quintero-7b05613a9)
 - **Email:** nataquinter654@gmail.com
