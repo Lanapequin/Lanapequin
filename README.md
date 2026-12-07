@@ -22,8 +22,9 @@ I build end-to-end web applications, cloud-native APIs, and AI-powered systems w
 ---
 
 ### 📌 Highlighted Projects
-- **TweetLite — AWS Serverless Microservices Migration:** REST API built in Java & Spring Boot under clean architecture, refactored into serverless microservices on AWS (Lambda, API Gateway, DynamoDB) with Auth0 and IAM policies.
-- **Power Garden: Juicy Brawl:** Engineered user authentication, identity validation, and real-time Quick Time Event (QTE) game mechanics in ASP.NET Core with MongoDB persistence, focusing on low-latency concurrency, security, and maintainability.
+- **TweetLite — AWS Serverless Microservices Migration:** Co-developed REST API, built in Java and Spring Boot under clean architecture principles, then refactored and migrated the monolith into serverless microservices on AWS (Lambda, API Gateway, DynamoDB) with Auth0 authentication, IAM security policies, and production CORS/routing configuration.
+
+- **Power Garden: Juicy Brawl:** Co-developed real-time multiplayer game; implemented user authentication, identity validation, and real-time Quick Time Event (QTE) game mechanics in ASP.NET Core with MongoDB persistence, focusing on low-latency concurrency, security, and maintainability.
 
 ---
 
